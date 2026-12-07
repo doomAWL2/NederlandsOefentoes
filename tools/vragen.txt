@@ -1,0 +1,685 @@
+=== SYSTEEMINSTRUCTIE VOOR CLAUDE ===
+Maak een uitgebreid quizprogramma waarmee de gebruiker ZOWEL alle begrippen en exacte betekenissen ALS de verhaalanalyse van Luna (citaten, gebeurtenissen, personages, tijdsprongen, perspectief, spanning, climax/anti-climax) kan oefenen.
+- Waar / Niet Waar: Gebruik de aangegeven waarde (WAAR of NIET WAAR).
+- Meerkeuze: Hussel (randomize) de antwoorden bij elke vraag voordat je ze toont. Het juiste antwoord staat aangegeven met [GOED].
+- Open vragen: Bouw een systeem in dat vergelijkbare/gelijkwaardige antwoorden ook goedkeurt (zoals Duolingo doet):
+  1. Hoofdletterongevoelig en negeer leestekens.
+  2. Negeer vulwoorden/inleidingen zoals "Het is...", "Dat betekent...", "Een hoofdpersoon is...", "Het is in het..." als het kernantwoord klopt (net zoals "verleden tijd" ook goed moet zijn bij "Het is in de verleden tijd").
+  3. Accepteer synoniemen, kernwoorden en licht afwijkende zinsopbouw zolang de kernbetekenis overeenkomt met het goede antwoord.
+
+====================================
+DEEL 1: WAAR OF NIET WAAR (65 VRAGEN)
+====================================
+
+--- BEGRIPPEN ---
+
+Vraag 1: Een hoofdpersoon is de belangrijkste persoon in het verhaal.
+Antwoord: WAAR
+
+Vraag 2: Een hoofdpersoon is een minder belangrijk persoon in het verhaal.
+Antwoord: NIET WAAR (Dat is een bijpersoon.)
+
+Vraag 3: Een bijpersoon is minder belangrijk in het verhaal.
+Antwoord: WAAR
+
+Vraag 4: Een bijpersoon is de belangrijkste persoon in het verhaal.
+Antwoord: NIET WAAR (Dat is de hoofdpersoon.)
+
+Vraag 5: Uiterlijk is hoe iemand er aan de buitenkant uitziet (bijv. bruine haren, gele trui).
+Antwoord: WAAR
+
+Vraag 6: Uiterlijk is hoe iemand van binnen is, waar je pas achter komt als je iemand beter leert kennen.
+Antwoord: NIET WAAR (Dat is het innerlijk.)
+
+Vraag 7: Innerlijk is hoe iemand van binnen is, waar je achter komt als je iemand beter leert kennen (bijv. vriendelijk).
+Antwoord: WAAR
+
+Vraag 8: Innerlijk is hoe iemand er aan de buitenkant uitziet.
+Antwoord: NIET WAAR (Dat is het uiterlijk.)
+
+Vraag 9: Spanning is het gevoel dat je wilt weten hoe een verhaal verder gaat.
+Antwoord: WAAR
+
+Vraag 10: Spanning betekent dat alle gebeurtenissen al zijn afgelopen en je niet meer verder wilt lezen.
+Antwoord: NIET WAAR (Spanning is het gevoel dat je wilt weten hoe een verhaal verder gaat.)
+
+Vraag 11: Actiespanning betekent dat er daadwerkelijk iets gebeurt waardoor je verder wilt lezen.
+Antwoord: WAAR
+
+Vraag 12: Actiespanning betekent dat de hoofdpersoon alleen maar denkt dat er iets gaat gebeuren.
+Antwoord: NIET WAAR (Dat is psychologische spanning; bij actiespanning gebeurt er daadwerkelijk iets.)
+
+Vraag 13: Psychologische spanning betekent dat de hoofdpersoon denkt dat er iets gaat gebeuren, waardoor je verder wilt lezen.
+Antwoord: WAAR
+
+Vraag 14: Psychologische spanning betekent dat er daadwerkelijk iets fysieks gebeurt.
+Antwoord: NIET WAAR (Dat is actiespanning; bij psychologische spanning denkt de hoofdpersoon dat er iets gaat gebeuren.)
+
+Vraag 15: Vermoedens zijn wat je denkt dat er gaat gebeuren.
+Antwoord: WAAR
+
+Vraag 16: Vermoedens zijn verkeerde informatie waardoor je op het verkeerde been wordt gezet.
+Antwoord: NIET WAAR (Dat is een dwaalspoor; vermoedens zijn wat je denkt dat er gaat gebeuren.)
+
+Vraag 17: Een dwaalspoor betekent dat jij als lezer op het verkeerde been wordt gezet en verkeerde info krijgt.
+Antwoord: WAAR
+
+Vraag 18: Een dwaalspoor betekent dat een gebeurtenis uit het verleden kort wordt genoemd.
+Antwoord: NIET WAAR (Dat is een terugblik; bij een dwaalspoor word je op het verkeerde been gezet.)
+
+Vraag 19: Een onverwachte wending betekent dat er iets onverwachts en verrassends gebeurt.
+Antwoord: WAAR
+
+Vraag 20: Een onverwachte wending betekent dat alles precies zo verloopt als je al had voorspeld.
+Antwoord: NIET WAAR (Bij een onverwachte wending gebeurt er juist iets onverwachts en verrassends.)
+
+Vraag 21: Vertraging betekent dat gebeurtenissen heel uitvoerig worden verteld en de schrijver heel veel details gebruikt.
+Antwoord: WAAR
+
+Vraag 22: Vertraging betekent dat de schrijver de tijd doorspoelt en veel gebeurtenissen kort vertelt.
+Antwoord: NIET WAAR (Dat is versnelling; bij vertraging worden gebeurtenissen juist heel uitvoerig en gedetailleerd verteld.)
+
+Vraag 23: Versnelling betekent dat de schrijver de tijd als het ware doorspoelt en veel gebeurtenissen kort vertelt.
+Antwoord: WAAR
+
+Vraag 24: Versnelling betekent dat gebeurtenissen met heel veel details uitvoerig worden beschreven.
+Antwoord: NIET WAAR (Dat is vertraging; bij versnelling wordt de tijd doorgespoeld.)
+
+Vraag 25: Een tijdsprong betekent dat we een stuk vooruit of achteruit gaan in de tijd.
+Antwoord: WAAR
+
+Vraag 26: Een tijdsprong is de tijd die je nodig hebt om het verhaal te lezen.
+Antwoord: NIET WAAR (Dat is de verteltijd; een tijdsprong is een stuk vooruit of achteruit gaan in de tijd.)
+
+Vraag 27: Een terugblik betekent dat een gebeurtenis uit het verleden kort wordt genoemd.
+Antwoord: WAAR
+
+Vraag 28: Een terugblik betekent dat we ver vooruit springen naar de toekomst.
+Antwoord: NIET WAAR (Een terugblik noemt kort een gebeurtenis uit het verleden.)
+
+Vraag 29: Verteltijd is de tijd die je nodig hebt om het verhaal te lezen (dit mag je uitdrukken in bladzijden).
+Antwoord: WAAR
+
+Vraag 30: Verteltijd is de tijd die voorbij is gegaan in het verhaal zelf.
+Antwoord: NIET WAAR (Dat is de vertelde tijd; verteltijd is de tijd die je nodig hebt om het verhaal te lezen.)
+
+Vraag 31: Vertelde tijd is de tijd die voorbij is gegaan in het verhaal.
+Antwoord: WAAR
+
+Vraag 32: Vertelde tijd mag je uitdrukken in het aantal bladzijden dat je leest.
+Antwoord: NIET WAAR (Dat geldt voor de verteltijd; vertelde tijd is de tijd die in het verhaal zelf voorbijgaat.)
+
+Vraag 33: Fictie omvat alle verzonnen verhalen.
+Antwoord: WAAR
+
+Vraag 34: Fictie omvat alle niet-verzonnen, waargebeurde verhalen.
+Antwoord: NIET WAAR (Dat is non-fictie; fictie zijn verzonnen verhalen.)
+
+Vraag 35: Non-fictie omvat alle niet-verzonnen verhalen.
+Antwoord: WAAR
+
+Vraag 36: Non-fictie omvat alle verzonnen verhalen.
+Antwoord: NIET WAAR (Dat is fictie; non-fictie zijn niet-verzonnen verhalen.)
+
+Vraag 37: Realistische fictie zijn verzonnen verhalen die in het echt zouden kunnen gebeuren.
+Antwoord: WAAR
+
+Vraag 38: Realistische fictie zijn verzonnen verhalen die niet in het echt kunnen gebeuren.
+Antwoord: NIET WAAR (Dat is niet-realistische fictie.)
+
+Vraag 39: Niet-realistische fictie zijn verzonnen verhalen die ook niet in het echt kunnen gebeuren.
+Antwoord: WAAR
+
+Vraag 40: Niet-realistische fictie zijn verhalen die echt zijn gebeurd.
+Antwoord: NIET WAAR (Dat is non-fictie; niet-realistische fictie zijn verzonnen verhalen die niet in het echt kunnen gebeuren.)
+
+Vraag 41: De climax is het hoogtepunt van de spanningsboog.
+Antwoord: WAAR
+
+Vraag 42: De climax is het moment waarop alle spanning ineens verdwijnt.
+Antwoord: NIET WAAR (Dat is een anti-climax; de climax is het hoogtepunt van de spanningsboog.)
+
+Vraag 43: Bij een anti-climax verdwijnt alle spanning ineens.
+Antwoord: WAAR
+
+Vraag 44: Een anti-climax is het allergrootste hoogtepunt van de spanningsboog.
+Antwoord: NIET WAAR (Dat is de climax; bij een anti-climax verdwijnt alle spanning ineens.)
+
+--- VERHAAL OVER LUNA ---
+
+Vraag 45: Luna is de hoofdpersoon in het verhaal.
+Antwoord: WAAR
+
+Vraag 46: Eveline, Ralf, Elbert en Isaac zijn bijpersonen in het verhaal.
+Antwoord: WAAR
+
+Vraag 47: Dat Luna slanke vingers en een smal middel heeft, hoort bij haar innerlijk.
+Antwoord: NIET WAAR (Dat is haar uiterlijk.)
+
+Vraag 48: Dat Luna snel bang is ('een angsthaas'), gedreven is met haar muziek en zorgzaam is voor Elbert, hoort bij haar innerlijk.
+Antwoord: WAAR
+
+Vraag 49: Het citaat "Elbert geeft haar een harde duw. Luna verliest haar evenwicht." is een voorbeeld van psychologische spanning.
+Antwoord: NIET WAAR (Dit is actiespanning, want er gebeurt daadwerkelijk iets fysieks.)
+
+Vraag 50: Het citaat "Nog steeds denkt ze voetstappen te horen, maar achterom kijken durft ze niet." is een voorbeeld van psychologische spanning.
+Antwoord: WAAR
+
+Vraag 51: Het verhaal over Luna is geschreven in het ik-perspectief.
+Antwoord: NIET WAAR (Het is geschreven in het hij/zij-perspectief / personale verteller.)
+
+Vraag 52: In een hij/zij-perspectief (personale verteller) beleef je alles mee door de ogen en gedachten van Luna in de ze/haar-vorm.
+Antwoord: WAAR
+
+Vraag 53: De verteltijd van het verhaal over Luna is 8 bladzijden (pagina 3 t/m 10, ongeveer 10 à 15 minuten leestijd).
+Antwoord: WAAR
+
+Vraag 54: De vertelde tijd van de hoofdgebeurtenissen in het verhaal over Luna is een heel jaar.
+Antwoord: NIET WAAR (De hoofdgebeurtenissen duren één avond, van vijf uur 's middags tot laat op diezelfde avond, met terugblikken naar één en twee maanden geleden.)
+
+Vraag 55: Wanneer Luna achter de piano zit en haar ademhalingsoefeningen heel uitgebreid worden beschreven (p. 3), is dat een voorbeeld van versnelling.
+Antwoord: NIET WAAR (Dat is een voorbeeld van vertraging, omdat een paar minuten heel gedetailleerd en uitvoerig worden beschreven.)
+
+Vraag 56: Wanneer de rest van de avond bij Eveline in één zin wordt samengevat terwijl Luna terugfietst (p. 6), is dat een voorbeeld van versnelling.
+Antwoord: WAAR
+
+Vraag 57: Het fragment waarin Luna terugdenkt aan hoe ze eerder met Ralf door het rotweer naar de bioscoop fietste, is een terugblik.
+Antwoord: WAAR
+
+Vraag 58: Twee maanden voor de hoofdgebeurtenis maakte Luna het uit met Ralf nadat ze Elbert beter leerde kennen.
+Antwoord: WAAR
+
+Vraag 59: Ruim een maand voor de hoofdgebeurtenis begonnen de dreigtelefoontjes en kreeg Luna een ring van Elbert.
+Antwoord: WAAR
+
+Vraag 60: Het verhaal over Luna is niet-realistische fictie omdat er bovennatuurlijke monsters in voorkomen.
+Antwoord: NIET WAAR (Het is realistische fictie: verzonnen, maar het zou in het echt kunnen gebeuren.)
+
+Vraag 61: Aan het einde van het verhaal ontdekt Luna dat haar eigen vriendin Eveline de stalker was en dat Elbert haar bedreigt.
+Antwoord: WAAR
+
+Vraag 62: Aan het begin van het verhaal is Luna al heel wantrouwend richting Eveline en Elbert.
+Antwoord: NIET WAAR (Aan het begin is ze juist naïef en goedgelovig, en vertrouwt ze hen blindelings.)
+
+Vraag 63: Het verhaal eindigt met een climax omdat Elbert Luna neersteekt.
+Antwoord: NIET WAAR (Het eindigt met een anti-climax: alle spanning verdwijnt ineens als Ralf en Eveline nonchalant aankomen.)
+
+Vraag 64: Als Ralf en Eveline aankomen ("Kappen daar, tortelduifjes!"), gooit Elbert zijn mes weg en verdwijnt de directe dreiging ineens.
+Antwoord: WAAR
+
+Vraag 65: Bij vijf uur 's middags krijgt Luna het dreigtelefoontje: "Ik hak je hand eraf...".
+Antwoord: WAAR
+
+====================================
+DEEL 2: MEERKEUZEVRAGEN (65 VRAGEN - KEUZES HUSSELEN / RANDOMIZEN)
+====================================
+
+--- BEGRIPPEN ---
+
+Vraag 1: Wat is een hoofdpersoon?
+- Belangrijkste persoon in het verhaal [GOED]
+- Minder belangrijk in het verhaal
+- Hoe iemand er aan de buitenkant uitziet
+- Het hoogtepunt van de spanningsboog
+
+Vraag 2: Welk begrip hoort bij: "Belangrijkste persoon in het verhaal"?
+- Hoofdpersoon [GOED]
+- Bijpersoon
+- Personale verteller
+- Climax
+
+Vraag 3: Wat is een bijpersoon?
+- Minder belangrijk in het verhaal [GOED]
+- Belangrijkste persoon in het verhaal
+- Hoe iemand van binnen is
+- Het gevoel dat je wilt weten hoe een verhaal verder gaat
+
+Vraag 4: Welk begrip hoort bij: "Minder belangrijk in het verhaal"?
+- Bijpersoon [GOED]
+- Hoofdpersoon
+- Dwaalspoor
+- Terugblik
+
+Vraag 5: Wat betekent 'uiterlijk'?
+- Hoe iemand er aan de buitenkant uitziet (bijv. bruine haren, gele trui) [GOED]
+- Hoe iemand van binnen is (bijv. vriendelijk)
+- Wat je denkt dat er gaat gebeuren
+- Alle niet-verzonnen verhalen
+
+Vraag 6: Welk begrip hoort bij: "Hoe iemand er aan de buitenkant uitziet (bijv. bruine haren, gele trui)"?
+- Uiterlijk [GOED]
+- Innerlijk
+- Fictie
+- Vertraging
+
+Vraag 7: Wat betekent 'innerlijk'?
+- Hoe iemand van binnen is; hier kom je achter als je iemand beter leert kennen (bijv. vriendelijk) [GOED]
+- Hoe iemand er aan de buitenkant uitziet (bijv. bruine haren, gele trui)
+- De tijd die voorbij is gegaan in het verhaal
+- Er gebeurt iets onverwachts en verrassends
+
+Vraag 8: Welk begrip hoort bij: "Hoe iemand van binnen is. Hier kom je achter als je iemand beter leert kennen"?
+- Innerlijk [GOED]
+- Uiterlijk
+- Psychologische spanning
+- Vermoedens
+
+Vraag 9: Wat betekent 'spanning'?
+- Het gevoel dat je wilt weten hoe een verhaal verder gaat [GOED]
+- Alle spanning verdwijnt ineens
+- Een stuk vooruit of achteruit gaan in de tijd
+- Verzonnen verhalen die niet in het echt kunnen gebeuren
+
+Vraag 10: Welk begrip hoort bij: "Het gevoel dat je wilt weten hoe een verhaal verder gaat"?
+- Spanning [GOED]
+- Climax
+- Anti-climax
+- Versnelling
+
+Vraag 11: Wat is actiespanning?
+- Er gebeurt daadwerkelijk iets waardoor je verder wilt lezen [GOED]
+- De hoofdpersoon denkt dat er iets gaat gebeuren, waardoor je verder wilt lezen
+- Jij als lezer wordt op het verkeerde been gezet
+- De schrijver spoelt de tijd als het ware door
+
+Vraag 12: Welk begrip hoort bij: "Er gebeurt daadwerkelijk iets waardoor je verder wilt lezen"?
+- Actiespanning [GOED]
+- Psychologische spanning
+- Dwaalspoor
+- Onverwachte wending
+
+Vraag 13: Wat is psychologische spanning?
+- De hoofdpersoon denkt dat er iets gaat gebeuren, waardoor je verder wilt lezen [GOED]
+- Er gebeurt daadwerkelijk iets waardoor je verder wilt lezen
+- Gebeurtenissen worden heel uitvoerig met veel details verteld
+- Het hoogtepunt van de spanningsboog
+
+Vraag 14: Welk begrip hoort bij: "De hoofdpersoon denkt dat er iets gaat gebeuren, waardoor je verder wilt lezen"?
+- Psychologische spanning [GOED]
+- Actiespanning
+- Vermoedens
+- Terugblik
+
+Vraag 15: Wat zijn vermoedens?
+- Wat je denkt dat er gaat gebeuren [GOED]
+- Jij als lezer wordt op het verkeerde been gezet, dus verkeerde info krijgen
+- Er gebeurt iets onverwachts en verrassends
+- Een gebeurtenis uit het verleden wordt kort genoemd
+
+Vraag 16: Welk begrip hoort bij: "Wat je denkt dat er gaat gebeuren"?
+- Vermoedens [GOED]
+- Dwaalspoor
+- Onverwachte wending
+- Tijdsprong
+
+Vraag 17: Wat is een dwaalspoor?
+- Jij als lezer wordt op het verkeerde been gezet, dus verkeerde info krijgen [GOED]
+- Wat je denkt dat er gaat gebeuren
+- De tijd die je nodig hebt om het verhaal te lezen
+- Alle verzonnen verhalen
+
+Vraag 18: Welk begrip hoort bij: "Jij als lezer wordt op het verkeerde been gezet, dus verkeerde info krijgen"?
+- Dwaalspoor [GOED]
+- Vermoedens
+- Onverwachte wending
+- Anti-climax
+
+Vraag 19: Wat is een onverwachte wending?
+- Er gebeurt iets onverwachts en verrassends [GOED]
+- Alle spanning verdwijnt ineens
+- Een gebeurtenis uit het verleden wordt kort genoemd
+- Hoe iemand van binnen is
+
+Vraag 20: Welk begrip hoort bij: "Er gebeurt iets onverwachts en verrassends"?
+- Onverwachte wending [GOED]
+- Dwaalspoor
+- Climax
+- Versnelling
+
+Vraag 21: Wat is vertraging?
+- Gebeurtenissen worden heel uitvoerig verteld; de schrijver gebruikt heel veel details [GOED]
+- De schrijver spoelt de tijd als het ware door; veel gebeurtenissen worden kort verteld
+- We gaan een stuk vooruit of achteruit in de tijd
+- De tijd die voorbij is gegaan in het verhaal
+
+Vraag 22: Welk begrip hoort bij: "Gebeurtenissen worden heel uitvoerig verteld. De schrijver gebruikt heel veel details"?
+- Vertraging [GOED]
+- Versnelling
+- Tijdsprong
+- Terugblik
+
+Vraag 23: Wat is versnelling?
+- De schrijver spoelt de tijd als het ware door; veel gebeurtenissen worden kort verteld [GOED]
+- Gebeurtenissen worden heel uitvoerig verteld met heel veel details
+- Een gebeurtenis uit het verleden wordt kort genoemd
+- De tijd die je nodig hebt om het verhaal te lezen
+
+Vraag 24: Welk begrip hoort bij: "De schrijver spoelt de tijd als het ware door. Zoveel gebeurtenissen worden kort verteld"?
+- Versnelling [GOED]
+- Vertraging
+- Tijdsprong
+- Vertelde tijd
+
+Vraag 25: Wat is een tijdsprong?
+- We gaan een stuk vooruit of achteruit in de tijd [GOED]
+- Een gebeurtenis uit het verleden wordt kort genoemd
+- De tijd die je nodig hebt om het verhaal te lezen
+- Het hoogtepunt van de spanningsboog
+
+Vraag 26: Welk begrip hoort bij: "We gaan een stuk vooruit of achteruit in de tijd"?
+- Tijdsprong [GOED]
+- Terugblik
+- Versnelling
+- Vertraging
+
+Vraag 27: Wat is een terugblik?
+- Een gebeurtenis uit het verleden wordt kort genoemd [GOED]
+- We gaan een stuk vooruit of achteruit in de tijd
+- De schrijver gebruikt heel veel details
+- Verzonnen verhalen die in het echt zouden kunnen gebeuren
+
+Vraag 28: Welk begrip hoort bij: "Een gebeurtenis uit het verleden wordt kort genoemd"?
+- Terugblik [GOED]
+- Tijdsprong
+- Vermoedens
+- Non-fictie
+
+Vraag 29: Wat is verteltijd?
+- De tijd die je nodig hebt om het verhaal te lezen; dit mag je uitdrukken in bladzijden [GOED]
+- De tijd die voorbij is gegaan in het verhaal
+- We gaan een stuk vooruit of achteruit in de tijd
+- Alle niet-verzonnen verhalen
+
+Vraag 30: Welk begrip hoort bij: "De tijd die je nodig hebt om het verhaal te lezen; dit mag je uitdrukken in bladzijden"?
+- Verteltijd [GOED]
+- Vertelde tijd
+- Tijdsprong
+- Versnelling
+
+Vraag 31: Wat is vertelde tijd?
+- De tijd die voorbij is gegaan in het verhaal [GOED]
+- De tijd die je nodig hebt om het verhaal te lezen (in bladzijden)
+- Een gebeurtenis uit het verleden wordt kort genoemd
+- Alle spanning verdwijnt ineens
+
+Vraag 32: Welk begrip hoort bij: "De tijd die voorbij is gegaan in het verhaal"?
+- Vertelde tijd [GOED]
+- Verteltijd
+- Vertraging
+- Terugblik
+
+Vraag 33: Wat is fictie?
+- Alle verzonnen verhalen [GOED]
+- Alle niet-verzonnen verhalen
+- Verzonnen verhalen die in het echt zouden kunnen gebeuren
+- Verzonnen verhalen die ook niet in het echt kunnen gebeuren
+
+Vraag 34: Welk begrip hoort bij: "Alle verzonnen verhalen"?
+- Fictie [GOED]
+- Non-fictie
+- Realistische fictie
+- Niet-realistische fictie
+
+Vraag 35: Wat is non-fictie?
+- Alle niet-verzonnen verhalen [GOED]
+- Alle verzonnen verhalen
+- Verzonnen verhalen die in het echt zouden kunnen gebeuren
+- Het hoogtepunt van de spanningsboog
+
+Vraag 36: Welk begrip hoort bij: "Alle niet-verzonnen verhalen"?
+- Non-fictie [GOED]
+- Fictie
+- Realistische fictie
+- Niet-realistische fictie
+
+Vraag 37: Wat is realistische fictie?
+- Verzonnen verhalen die in het echt zouden kunnen gebeuren [GOED]
+- Verzonnen verhalen die ook niet in het echt kunnen gebeuren
+- Alle niet-verzonnen verhalen
+- Alle verzonnen verhalen
+
+Vraag 38: Welk begrip hoort bij: "Verzonnen verhalen die in het echt zouden kunnen gebeuren"?
+- Realistische fictie [GOED]
+- Niet-realistische fictie
+- Non-fictie
+- Fictie
+
+Vraag 39: Wat is niet-realistische fictie?
+- Verzonnen verhalen die ook niet in het echt kunnen gebeuren [GOED]
+- Verzonnen verhalen die in het echt zouden kunnen gebeuren
+- Alle niet-verzonnen verhalen
+- Jij als lezer wordt op het verkeerde been gezet
+
+Vraag 40: Welk begrip hoort bij: "Verzonnen verhalen die ook niet in het echt kunnen gebeuren"?
+- Niet-realistische fictie [GOED]
+- Realistische fictie
+- Non-fictie
+- Fictie
+
+Vraag 41: Wat is de climax?
+- Het hoogtepunt van de spanningsboog [GOED]
+- Alle spanning verdwijnt ineens
+- Het gevoel dat je wilt weten hoe een verhaal verder gaat
+- Er gebeurt iets onverwachts en verrassends
+
+Vraag 42: Welk begrip hoort bij: "Het hoogtepunt van de spanningsboog"?
+- Climax [GOED]
+- Anti-climax
+- Spanning
+- Actiespanning
+
+Vraag 43: Wat is een anti-climax?
+- Alle spanning verdwijnt ineens [GOED]
+- Het hoogtepunt van de spanningsboog
+- Er gebeurt daadwerkelijk iets waardoor je verder wilt lezen
+- De hoofdpersoon denkt dat er iets gaat gebeuren
+
+Vraag 44: Welk begrip hoort bij: "Alle spanning verdwijnt ineens"?
+- Anti-climax [GOED]
+- Climax
+- Spanning
+- Psychologische spanning
+
+--- VERHAAL OVER LUNA ---
+
+Vraag 45: Wie is de hoofdpersoon in het verhaal?
+- Luna [GOED]
+- Eveline
+- Ralf
+- Elbert
+
+Vraag 46: Welk citaat laat een kenmerk van Luna's uiterlijk zien?
+- "Ze slaat haar armen rond haar eigen smalle middel." [GOED]
+- "Door die verdomde telefoontjes van de afgelopen maand is ze zo’n angsthaas geworden."
+- "Zelfs haar eigen vriendje Elbert heeft Luna erbuiten gehouden."
+- "Gelukkig neemt Elbert het goed op en vindt hij het verstandig dat ze zo gedreven is."
+
+Vraag 47: Welk citaat laat zien dat Luna zorgzaam is / anderen niet ongerust wil maken (innerlijk)?
+- "Zelfs haar eigen vriendje Elbert heeft Luna erbuiten gehouden. Hij zal zich alleen maar zorgen gaan maken" [GOED]
+- "Luna kijkt naar haar slanke vinger die gesierd wordt door de ring."
+- "Luna’s hakken tikken melodisch over het tuinpad"
+- "Ralf legt plots zijn hand op haar natte spijkerbroek ter hoogte van haar knie."
+
+Vraag 48: Welk citaat uit het verhaal is een voorbeeld van actiespanning?
+- "Ze rent naar de keuken om een groot mes te pakken om zichzelf mee te kunnen verdedigen." [GOED]
+- "Haar gedachten schieten alle kanten op, bedenken de meest vreselijke doemscenario’s."
+- "Nog steeds denkt ze voetstappen te horen, maar achterom kijken durft ze niet."
+- "Het is inmiddels al donker buiten, maar de straten zijn gelukkig goed verlicht."
+
+Vraag 49: Welk citaat uit het verhaal is een voorbeeld van psychologische spanning?
+- "Haar gedachten schieten alle kanten op, bedenken de meest vreselijke doemscenario’s." [GOED]
+- "Elbert geeft haar een harde duw. Luna verliest haar evenwicht."
+- "Ze rent naar de keuken om een groot mes te pakken om zichzelf mee te kunnen verdedigen."
+- "Het is al laat als Luna terugfietst. Gelukkig is het wel opgehouden met regenen."
+
+Vraag 50: Welk verhaalperspectief wordt gebruikt in het verhaal over Luna?
+- Hij/zij-perspectief (personale verteller) [GOED]
+- Ik-perspectief
+- Alwetende verteller in de wij-vorm
+- Jij-perspectief
+
+Vraag 51: Hoe lang is de verteltijd van het verhaal over Luna?
+- 8 bladzijden (pagina 3 t/m 10, ongeveer 10 à 15 minuten leestijd) [GOED]
+- Eén avond (van vijf uur 's middags tot laat op diezelfde avond)
+- Twee maanden
+- Ruim een maand
+
+Vraag 52: Hoe lang is de vertelde tijd van de hoofdgebeurtenissen in het verhaal over Luna?
+- Eén avond (van vijf uur 's middags tot laat op diezelfde avond) [GOED]
+- 8 bladzijden
+- 10 à 15 minuten
+- Drie weken
+
+Vraag 53: Welk fragment uit het verhaal over Luna is een voorbeeld van vertraging?
+- Luna zit achter de piano en haar ademhalingsoefeningen en houding worden heel uitgebreid met veel details beschreven (p. 3) [GOED]
+- De hele avond bij Eveline wordt in één zin samengevat terwijl Luna terugfietst (p. 6)
+- Luna denkt terug aan een bioscoopbezoek met Ralf in het rotweer (p. 4)
+- Het wordt plotseling donker terwijl het eerst vijf uur 's middags was (p. 4)
+
+Vraag 54: Welk fragment uit het verhaal over Luna is een voorbeeld van versnelling?
+- "Het is al laat als Luna terugfietst. [...] Het was een gezellige avond, op Ralph zijn aanwezigheid na..." (p. 6) [GOED]
+- "Ze ademt diep in en laat haar vingers zweven over de toetsen. [...] Deze oefening herhaalt ze tot haar hartslag wat is afgenomen." (p. 3)
+- "De laatste keer dat ze zulk rotweer had op de fiets, fietste ze namelijk samen met Ralf naar de bios." (p. 4)
+- "Elbert geeft haar een harde duw. Luna verliest haar evenwicht." (p. 9)
+
+Vraag 55: Wat gebeurt er in de terugblik van "Twee maanden geleden" (p. 5)?
+- Luna maakt het uit met Ralf nadat ze Elbert beter leert kennen [GOED]
+- De anonieme, dreigende telefoontjes beginnen
+- Luna krijgt een rode kaart in de bus
+- Luna fietst door de regen naar Eveline
+
+Vraag 56: Wat gebeurt er in de terugblik van "Ruim een maand geleden" (p. 4)?
+- De anonieme, dreigende telefoontjes beginnen en Luna krijgt een ring van Elbert [GOED]
+- Luna maakt het uit met Ralf
+- Luna wordt buiten door Elbert aangevallen met een mes
+- Luna sluit de gordijnen om vijf uur 's middags
+
+Vraag 57: Wat gebeurt er in het verhaal om vijf uur 's middags (p. 3)?
+- Luna krijgt een dreigtelefoontje ("Ik hak je hand eraf...") en gaat angstig naar boven [GOED]
+- Luna fietst alleen terug naar huis en denkt voetstappen te horen
+- Luna ontdekt dat Eveline de stalker is
+- Luna eet broodjes kroket bij Eveline
+
+Vraag 58: Wat gebeurt er tijdens de schemering (p. 3–4)?
+- Luna denkt iemand met een capuchon achter de struiken te zien en wordt gebeld door Eveline [GOED]
+- Luna maakt het uit met Ralf
+- Elbert gooit zijn mes weg en Eveline maakt haar excuses
+- Luna krijgt een ring van Elbert
+
+Vraag 59: Wat gebeurt er laat op de avond (p. 6–7)?
+- Luna fietst alleen terug naar huis, denkt voetstappen te horen en sluit zich binnen op [GOED]
+- Luna zit achter de piano ademhalingsoefeningen te doen
+- Luna fietst met Ralf naar de bioscoop in de regen
+- Luna krijgt het eerste dreigtelefoontje om vijf uur
+
+Vraag 60: Wat gebeurt er helemaal aan het einde, 's avonds laat (p. 7–10)?
+- Luna krijgt een rode kaart in de bus, ontdekt dat Eveline de stalker is en wordt buiten door Elbert aangevallen tot Ralf en Eveline aankomen [GOED]
+- Luna belt Eveline op om te vragen of ze mag langskomen
+- Luna koopt een nieuwe ring voor Elbert
+- Luna gaat slapen zonder dat er nog iets gebeurt
+
+Vraag 61: Tot welk genre behoort het verhaal over Luna?
+- Realistische fictie [GOED]
+- Niet-realistische fictie
+- Non-fictie
+- Sprookje
+
+Vraag 62: Wat is een goede reden waarom het verhaal over Luna realistisch is?
+- Alledaagse situaties (piano oefenen, fietsen door de regen) en herkenbare emoties zoals jaloezie komen in het echt voor [GOED]
+- Het verhaal is een waargebeurd nieuwsbericht uit de krant
+- Er komen magische ringen en tijdmachines in voor
+- Niemand in het verhaal voelt emoties
+
+Vraag 63: Welke ontwikkeling maakt Luna door in het verhaal?
+- Ze gaat van angstig en naïef/goedgelovig naar wakker geschud en wantrouwend omdat ze ontdekt dat jaloezie alles kapot heeft gemaakt [GOED]
+- Ze gaat van heel dapper en zelfverzekerd naar totaal onbezorgd
+- Ze wordt aan het einde beste vriendinnen met iemand die ze eerst haatte
+- Ze maakt helemaal geen ontwikkeling door en blijft precies hetzelfde
+
+Vraag 64: Hoe eindigt het verhaal over Luna?
+- Met een anti-climax, omdat de spanning ineens verdwijnt als Ralf en Eveline nonchalant aankomen [GOED]
+- Met een grote climax waarin een lang gevecht uitbreekt
+- Met een open einde waarin Luna nog steeds niet weet wie haar belde
+- Met een terugblik naar haar basisschooltijd
+
+Vraag 65: Waarom is het einde van het verhaal over Luna een anti-climax?
+- Eerst trekt Elbert een mes en duwt hij Luna op de grond, maar zodra Ralf en Eveline aankomen ("Kappen daar, tortelduifjes!") gooit Elbert zijn mes weg en zakt de dreiging ineens weg [GOED]
+- Omdat er het hele verhaal lang helemaal geen spanning was
+- Omdat het verhaal precies stopt op het moment dat Elbert het mes trekt
+- Omdat Luna verhuist naar een andere stad
+
+====================================
+DEEL 3: OPEN VRAGEN (65 VRAGEN - DUOLINGO-STIJL ANTWOORDCHECK VEREIST)
+====================================
+
+--- BEGRIPPEN ---
+
+Vraag 1: Wat is een hoofdpersoon?
+Antwoord: De belangrijkste persoon in het verhaal.
+Vergelijkbaar accepteren: "het is de belangrijkste persoon in het verhaal", "belangrijkste persoon", "de hoofdrolspeler".
+
+Vraag 2: Welk begrip past bij: "Belangrijkste persoon in het verhaal"?
+Antwoord: Hoofdpersoon.
+Vergelijkbaar accepteren: "de hoofdpersoon", "een hoofdpersoon", "het is een hoofdpersoon".
+
+Vraag 3: Wat is een bijpersoon?
+Antwoord: Minder belangrijk in het verhaal.
+Vergelijkbaar accepteren: "een minder belangrijk persoon in het verhaal", "iemand die minder belangrijk is", "niet de belangrijkste persoon".
+
+Vraag 4: Welk begrip past bij: "Minder belangrijk in het verhaal"?
+Antwoord: Bijpersoon.
+Vergelijkbaar accepteren: "de bijpersoon", "een bijpersoon", "het is een bijpersoon".
+
+Vraag 5: Wat betekent het begrip 'uiterlijk'?
+Antwoord: Hoe iemand er aan de buitenkant uitziet (bijv. bruine haren, gele trui).
+Vergelijkbaar accepteren: "hoe iemand eruitziet", "de buitenkant van iemand", "hoe je er aan de buitenkant uitziet".
+
+Vraag 6: Welk begrip past bij: "Hoe iemand er aan de buitenkant uitziet"?
+Antwoord: Uiterlijk.
+Vergelijkbaar accepteren: "het uiterlijk", "iemands uiterlijk".
+
+Vraag 7: Wat betekent het begrip 'innerlijk'?
+Antwoord: Hoe iemand van binnen is. Hier kom je achter als je iemand beter leert kennen (bijv. vriendelijk).
+Vergelijkbaar accepteren: "hoe iemand van binnen is", "het karakter van iemand", "hoe iemand echt is als je diegene leert kennen".
+
+Vraag 8: Welk begrip past bij: "Hoe iemand van binnen is"?
+Antwoord: Innerlijk.
+Vergelijkbaar accepteren: "het innerlijk", "iemands innerlijk".
+
+Vraag 9: Wat betekent het begrip 'spanning'?
+Antwoord: Het gevoel dat je wilt weten hoe een verhaal verder gaat.
+Vergelijkbaar accepteren: "dat je wilt weten hoe het verhaal verder gaat", "nieuwsgierig zijn hoe het afloopt".
+
+Vraag 10: Welk begrip past bij: "Het gevoel dat je wilt weten hoe een verhaal verder gaat"?
+Antwoord: Spanning.
+Vergelijkbaar accepteren: "de spanning".
+
+Vraag 11: Wat is actiespanning?
+Antwoord: Er gebeurt daadwerkelijk iets waardoor je verder wilt lezen.
+Vergelijkbaar accepteren: "er gebeurt echt iets waardoor je verder wilt lezen", "spanning doordat er iets gebeurt".
+
+Vraag 12: Welk begrip past bij: "Er gebeurt daadwerkelijk iets waardoor je verder wilt lezen"?
+Antwoord: Actiespanning.
+Vergelijkbaar accepteren: "de actiespanning", "het is actiespanning".
+
+Vraag 13: Wat is psychologische spanning?
+Antwoord: De hoofdpersoon denkt dat er iets gaat gebeuren, waardoor je verder wilt lezen.
+Vergelijkbaar accepteren: "de hoofdpersoon denkt dat er iets gaat gebeuren", "spanning in de gedachten van de hoofdpersoon".
+
+Vraag 14: Welk begrip past bij: "De hoofdpersoon denkt dat er iets gaat gebeuren, waardoor je verder wilt lezen"?
+Antwoord: Psychologische spanning.
+Vergelijkbaar accepteren: "de psychologische spanning", "het is psychologische spanning".
+
+Vraag 15: Wat betekent 'vermoedens'?
+Antwoord: Wat je denkt dat er gaat gebeuren.
+Vergelijkbaar accepteren: "iets wat je denkt dat er gaat gebeuren", "jouw verwachting van wat er gebeurt".
+
+Vraag 16: Welk begrip past bij: "Wat je denkt dat er gaat gebeuren"?
+Antwoord: Vermoedens.
+Vergelijkbaar accepteren: "vermoeden", "een vermoeden", "de vermoedens".
+
+Vraag 17: Wat betekent 'dwaalspoor'?
+Antwoord: Jij als lezer wordt op het verkeerde been gezet, dus verkeerde info krijgen.
+Vergelijkbaar accepteren: "op het verkeerde been gezet worden", "verkeerde info krijgen als lezer", "misleid worden".
+
+Vraag 18: Welk begrip past bij: "Jij

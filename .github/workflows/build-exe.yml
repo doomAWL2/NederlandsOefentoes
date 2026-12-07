@@ -1,0 +1,43 @@
+name: Bouw exe
+
+on:
+  push:
+    branches: [main]
+    paths: ["index.html", "exe/**", ".github/workflows/build-exe.yml"]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pakketten installeren
+        run: python -m pip install --upgrade pyinstaller pywebview
+
+      - name: Exe bouwen
+        shell: pwsh
+        run: |
+          Copy-Item index.html exe/index.html -Force
+          Set-Location exe
+          python -m PyInstaller --noconfirm --onefile --windowed --name Oefentoets --add-data "index.html;." main.py
+
+      - name: Exe als download klaarzetten
+        uses: actions/upload-artifact@v4
+        with:
+          name: Oefentoets-exe
+          path: exe/dist/Oefentoets.exe
+
+      - name: Release maken bij een versie-tag (v...)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: exe/dist/Oefentoets.exe
