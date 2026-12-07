@@ -840,20 +840,21 @@ async function controleer(){
     return;
   }
   const ant = S.huidig.antwoord.replace(/\.+$/, "");
+  const extra = S.huidig.uitleg ? " " + S.huidig.uitleg : "";
   const kandidaten = [S.huidig.antwoord, ...(S.huidig.alternatieven || [])];
   const bedoeld = spelfout(gegeven, kandidaten);
   if(bedoeld){
-    verwerk(true, `Goed! Let op de spelling: bedoel je ${bedoeld}?`, "", null, null);
+    verwerk(true, `Goed! Let op de spelling: bedoel je ${bedoeld}?` + (S.huidig.uitleg ? " " + S.huidig.uitleg : ""), "", null, null);
     fb.className = "feedback spel";
     inv.style.boxShadow = "0 0 0 4px #fb923c";
     return;
   }
   const loc = beoordeelLokaal(S.huidig.antwoord, S.huidig.alternatieven || [], gegeven);
   if(loc.oordeel === "goed"){
-    return verwerk(true, `Goed! Het antwoord is: ${ant}.`, "", null, null);
+    return verwerk(true, `Goed! Het antwoord is: ${ant}.` + extra, "", null, null);
   }
   if(loc.oordeel === "fout"){
-    return verwerk(false, "", `Helaas. Het juiste antwoord is: ${ant}.`, null, null);
+    return verwerk(false, "", `Helaas. Het juiste antwoord is: ${ant}.` + extra, null, null);
   }
   // twijfelgeval: de leerling beoordeelt zelf, met het juiste antwoord erbij
   inv.disabled = true;
@@ -869,8 +870,9 @@ async function controleer(){
 function zelfNakijken(goed){
   if(S.klaar) return;
   const ant = S.huidig.antwoord.replace(/\.+$/, "");
-  if(goed) verwerk(true, `Goed gedaan! Het antwoord is: ${ant}.`, "", null, null);
-  else verwerk(false, "", `Het juiste antwoord is: ${ant}.`, null, null);
+  const extra = S.huidig.uitleg ? " " + S.huidig.uitleg : "";
+  if(goed) verwerk(true, `Goed gedaan! Het antwoord is: ${ant}.` + extra, "", null, null);
+  else verwerk(false, "", `Het juiste antwoord is: ${ant}.` + extra, null, null);
 }
 
 /* ---------- eindscherm ---------- */

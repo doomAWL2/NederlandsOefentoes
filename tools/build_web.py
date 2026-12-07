@@ -3,6 +3,9 @@ import json
 from pathlib import Path
 here = Path(__file__).parent
 d = json.loads((here / "data.json").read_text(encoding="utf-8"))
+uitleg = json.loads((here / "uitleg.json").read_text(encoding="utf-8"))
+for q, tekst in zip(d["quiz"], uitleg):
+    q["uitleg"] = tekst
 data = ("const QUIZ = " + json.dumps(d["quiz"], ensure_ascii=False) + ";\n"
         "const VERHAAL = " + json.dumps(d["verhaal"], ensure_ascii=False) + ";")
 data = data.replace("</", "<\\/")
