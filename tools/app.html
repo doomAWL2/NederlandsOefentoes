@@ -84,7 +84,7 @@ button{font-family:inherit}
   45%{transform:translateX(-10px)}60%{transform:translateX(8px)}75%{transform:translateX(-4px)}100%{transform:translateX(0)}}
 .vraagtekst{font-size:clamp(20px,2.2vw + .4rem,40px);font-weight:700;line-height:1.35;margin:0}
 .feedback{min-height:1.6em;margin:clamp(10px,2vh,22px) 0 clamp(6px,1.5vh,14px);font-size:clamp(17px,1.5vw + .4rem,28px);font-weight:800;text-align:center;line-height:1.4}
-.feedback.goed{color:#4ade80}.feedback.fout{color:#f87171}.feedback.waarschuw{color:var(--geel)}
+.feedback.goed{color:#4ade80}.feedback.fout{color:#f87171}.feedback.waarschuw{color:var(--geel)}.feedback.spel{color:#fb923c}
 .antwoorden{width:100%;display:flex;flex-wrap:wrap;gap:clamp(12px,2vw,26px);justify-content:center}
 .mc-rooster{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.6vw,20px);width:min(1100px,100%)}
 .invoer{width:min(720px,90vw);font:600 clamp(20px,2vw,30px) inherit;text-align:center;padding:.5em .6em;border-radius:18px;border:0;background:#f5f3ff;color:#14102e;outline:none;box-shadow:0 8px 24px rgba(0,0,0,.3)}
@@ -441,6 +441,29 @@ function lijktOp(sleutel, gegeven){
   const vorm = dice(sk.join(" "), gk.join(" "));
   return 0.7 * dekking + 0.3 * vorm;
 }
+function levenshtein(a, b){
+  let rij = Array.from({length: b.length + 1}, (_, j) => j);
+  for(let i = 1; i <= a.length; i++){
+    const nieuw = [i];
+    for(let j = 1; j <= b.length; j++){
+      nieuw[j] = Math.min(rij[j] + 1, nieuw[j-1] + 1, rij[j-1] + (a[i-1] === b[j-1] ? 0 : 1));
+    }
+    rij = nieuw;
+  }
+  return rij[b.length];
+}
+// Geeft het juiste antwoord terug als het gegeven antwoord er op een spelfout na op lijkt, anders null
+function spelfout(gegeven, kandidaten){
+  const g = normaliseer(gegeven);
+  if(!g) return null;
+  for(const k of kandidaten){
+    const n = normaliseer(k);
+    if(!n || n === g) continue;
+    const d = levenshtein(g, n);
+    if(d <= Math.max(1, Math.floor(n.length / 6))) return k.replace(/\.+$/, "");
+  }
+  return null;
+}
 const DREMPEL_GOED = 0.55;
 const DREMPEL_FOUT = 0.42;
 
@@ -793,7 +816,8 @@ function kiesTf(keuze){
   const bWaar = btns[0], bNiet = btns[1];
   const goedEl = waar ? bWaar : bNiet;
   const kiesEl = keuze ? bWaar : bNiet;
-  verwerk(keuze === waar, "Goed!", `Helaas, het is ${juist}.${uitleg}`, goedEl, kiesEl);
+  const tekstGoed = "Goed!" + (S.huidig.uitleg ? " " + S.huidig.uitleg : "");
+  verwerk(keuze === waar, tekstGoed, `Helaas, het is ${juist}.${uitleg}`, goedEl, kiesEl);
 }
 
 function kiesMc(i){
@@ -801,7 +825,8 @@ function kiesMc(i){
   const gekozen = S.volgorde[i];
   const btns = [...document.querySelectorAll("#antwoorden .knop")];
   const goedIdx = S.volgorde.indexOf(S.huidig.goed);
-  verwerk(gekozen === S.huidig.goed, "Goed!", `Helaas. Het juiste antwoord is: ${S.huidig.goed}`, btns[goedIdx], btns[i]);
+  const uitleg = S.huidig.uitleg ? " " + S.huidig.uitleg : "";
+  verwerk(gekozen === S.huidig.goed, "Goed!" + uitleg, `Helaas. Het juiste antwoord is: ${S.huidig.goed}.${uitleg}`, btns[goedIdx], btns[i]);
 }
 
 async function controleer(){
@@ -815,6 +840,14 @@ async function controleer(){
     return;
   }
   const ant = S.huidig.antwoord.replace(/\.+$/, "");
+  const kandidaten = [S.huidig.antwoord, ...(S.huidig.alternatieven || [])];
+  const bedoeld = spelfout(gegeven, kandidaten);
+  if(bedoeld){
+    verwerk(true, `Goed! Let op de spelling: bedoel je ${bedoeld}?`, "", null, null);
+    fb.className = "feedback spel";
+    inv.style.boxShadow = "0 0 0 4px #fb923c";
+    return;
+  }
   const loc = beoordeelLokaal(S.huidig.antwoord, S.huidig.alternatieven || [], gegeven);
   if(loc.oordeel === "goed"){
     return verwerk(true, `Goed! Het antwoord is: ${ant}.`, "", null, null);
